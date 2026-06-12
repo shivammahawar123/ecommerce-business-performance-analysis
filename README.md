@@ -198,7 +198,7 @@ Lowest-rated high-volume categories include:
 * Furniture Decor
 * Computer Accessories
 * Watches Gifts
-* Garden Tools
+* Housewares
 
 These categories should be prioritized for quality improvement initiatives.
 
@@ -295,7 +295,7 @@ Focus quality improvement initiatives on:
 * Furniture Decor
 * Computer Accessories
 * Watches Gifts
-* Garden Tools
+* Housewares
 
 ---
 
